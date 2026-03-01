@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!--
+      BinaryFormatter is obsolete in .NET 5+ and removed in .NET 9+.
+      This property generates the runtimeconfig.json entry to re-enable it for net8.0.
+    -->
+    <EnableUnsafeBinaryFormatterSerialization>true</EnableUnsafeBinaryFormatterSerialization>
+  </PropertyGroup>
+
+  <!-- Prevent the test project's files from being compiled into the main project -->
+  <ItemGroup>
+    <Compile Remove="RuinaSaveDataConverter.Tests/**" />
+    <None Remove="RuinaSaveDataConverter.Tests/**" />
+  </ItemGroup>
+</Project>
