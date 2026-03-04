@@ -2,6 +2,8 @@
 
 CLI tool that converts Library of Ruina's binary `.dat` save files to and from JSON, for human-readable inspection and editing.
 
+**AI Disclaimer**: This was vibecoded with Claude Sonnet 4.6
+
 ## Compilation
 
 Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0). Do **not** upgrade to .NET 9+ as BinaryFormatter is obsolete, removed in .NET 9, and should not be used. See https://aka.ms/binaryformatter for more information.
